@@ -8,10 +8,10 @@
     <recordKeyType typeId="6b0f99f8-8fe7-4666-9261-4f73784ccb04" valueTypeId="79b45a6c-5dfc-46f9-84ed-7f2f8d958eda"/>
     <recordType typeId="eabe1009-091c-4df9-96b1-c72d05390aed" valueTypeId="856474c2-e3cb-4b4e-9418-4c7eae811e0e"/>
   </producedTypes>
-  <name>ОстаткиНоменклатуры</name>
+  <name>ОстаткиПоСкладам</name>
   <synonym>
     <key>ru</key>
-    <value>Остатки номенклатуры</value>
+    <value>Остатки по складам</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <standardAttributes>
@@ -55,6 +55,8 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
   <resources uuid="1e142f39-70d2-42a3-a260-ce71853e6408">
     <name>Количество</name>
     <synonym>
@@ -79,6 +81,21 @@
     </synonym>
     <type>
       <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="1c65e942-4d32-46b4-a63b-614f730026cc">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
