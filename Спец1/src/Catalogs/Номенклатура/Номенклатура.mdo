@@ -71,7 +71,7 @@
     <name>Parent</name>
     <synonym>
       <key>ru</key>
-      <value>Родитель</value>
+      <value>Группа номенклатуры</value>
     </synonym>
     <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:UndefinedValue"/>
