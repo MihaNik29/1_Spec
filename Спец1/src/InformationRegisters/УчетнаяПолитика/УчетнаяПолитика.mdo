@@ -19,6 +19,10 @@
   <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
   <mainFilterOnPeriod>true</mainFilterOnPeriod>
   <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </recordPresentation>
   <resources uuid="331f5d9d-2f3b-4a5f-bb2f-a01747b2ddcf">
     <name>МетодСписания</name>
     <synonym>
