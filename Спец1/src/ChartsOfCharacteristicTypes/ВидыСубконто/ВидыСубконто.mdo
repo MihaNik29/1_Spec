@@ -93,6 +93,10 @@
   </standardAttributes>
   <createOnInput>DontUse</createOnInput>
   <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Виды субконто</value>
+  </objectPresentation>
   <type>
     <types>CatalogRef.Номенклатура</types>
     <types>Date</types>
