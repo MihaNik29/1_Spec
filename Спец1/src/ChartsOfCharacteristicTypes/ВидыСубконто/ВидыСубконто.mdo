@@ -93,8 +93,16 @@
   </standardAttributes>
   <createOnInput>DontUse</createOnInput>
   <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Виды субконто</value>
+  </objectPresentation>
   <type>
     <types>CatalogRef.Номенклатура</types>
+    <types>Date</types>
+    <dateQualifiers>
+      <dateFractions>Date</dateFractions>
+    </dateQualifiers>
   </type>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
@@ -110,6 +118,17 @@
       <code>000000001</code>
       <type>
         <types>CatalogRef.Номенклатура</types>
+      </type>
+    </items>
+    <items id="28f00877-4d4e-46b8-9c66-1d8eb8c4907f">
+      <name>СрокГодности</name>
+      <description>Срок годности</description>
+      <code>000000002</code>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
       </type>
     </items>
   </predefined>

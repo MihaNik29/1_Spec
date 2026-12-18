@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8cb3be6-985d-41d7-826f-0f7832b71bd3">
+  <name>БухгалтерскийУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бухгалтерский учет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ChartOfAccounts.Управленческий</content>
+  <content>ChartOfCharacteristicTypes.ВидыСубконто</content>
+  <content>AccountingRegister.Управленческий</content>
+  <content>Document.Операция</content>
+  <content>Report.ОстаткиТоваровБУ</content>
+  <content>Document.ПриходнаяНакладная</content>
+  <content>Document.РасходнаяНакладная</content>
+  <content>Catalog.Номенклатура</content>
+</mdclass:Subsystem>

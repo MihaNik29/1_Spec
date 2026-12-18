@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e713ca2-8fc6-4716-bb84-b371f393555c">
+  <producedTypes>
+    <objectType typeId="601845b8-b81f-4fd8-9ac2-4812ff586526" valueTypeId="4bd760ba-be5a-4ecd-b9dd-efbd5aa834ad"/>
+    <refType typeId="2c59cdc7-ce04-4963-9a32-12740a1aa603" valueTypeId="d5b39b33-7983-48db-9d6b-3b2576468b74"/>
+    <selectionType typeId="d3e547fa-2179-43b4-972a-78da01aab31f" valueTypeId="1bfc6548-9ccf-4405-9fa9-311e311646b2"/>
+    <listType typeId="b3d45c6d-7b57-490a-a9d6-e9dedb8fdfc3" valueTypeId="05e7e690-fd04-4bea-ae6d-86b3813ef7e4"/>
+    <managerType typeId="38026021-af72-4a2e-af97-54a569d307ab" valueTypeId="060e2eaf-a32a-4ffd-b17d-f17c48386650"/>
+  </producedTypes>
+  <name>Операция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Операция</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Операция.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Операция</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.Операция.Form.ФормаДокумента</defaultObjectForm>
+  <posting>Deny</posting>
+  <registerRecords>AccountingRegister.Управленческий</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="49104184-e3bf-4577-98ea-d47cfbf8899d">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="f7d52828-cedf-4009-bfe6-df11b4baae0d">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>
