@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f188581-5446-4f94-9a99-947f5efa6d98">
+  <producedTypes>
+    <objectType typeId="aa591329-2ab4-49b8-b3c1-f603e0aee8e9" valueTypeId="54cf2082-13d5-4e08-a53f-2748b9978380"/>
+    <refType typeId="5f4c629b-dbec-4dd8-9c1b-2877294c4896" valueTypeId="bb70bfa9-08fb-42cc-9011-bd85ea2d4c45"/>
+    <selectionType typeId="1aedabac-c0b7-46e8-aad1-caa1207760cb" valueTypeId="99f64f28-ef3a-451a-bf74-21e3cd98986a"/>
+    <listType typeId="fe1b908b-7801-4fe9-af8d-44e21096dd61" valueTypeId="aeed5033-7536-4638-8e3d-6b5a50e1cc08"/>
+    <managerType typeId="c038a7ec-b013-4f66-8822-105fdca6b218" valueTypeId="7b32a2a9-0d7f-457d-ab3b-303d62817624"/>
+  </producedTypes>
+  <name>Графики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Графики.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Графики.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="607fa2e5-ea5e-4c87-8418-73300b333d9e">
+      <name>Пятидневка</name>
+      <description>Пятидневка</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
