@@ -89,6 +89,7 @@
   <informationRegisters>InformationRegister.ГрафикиРаботы</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОСотрудниках</informationRegisters>
   <informationRegisters>InformationRegister.УчетнаяПолитика</informationRegisters>
+  <informationRegisters>InformationRegister.ЗначенияПроцентаПремии</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиПоСкладам</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Себестоимость</accumulationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.СвойстваОбъектов</chartsOfCharacteristicTypes>

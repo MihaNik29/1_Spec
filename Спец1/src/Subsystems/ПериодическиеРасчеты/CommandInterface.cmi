@@ -23,6 +23,8 @@
     <placementFragments>
       <group>CommandGroup.РегистрыСведений</group>
       <commands>InformationRegister.ГрафикиРаботы.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.СведенияОСотрудниках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.ЗначенияПроцентаПремии.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.Документы</group>
@@ -48,6 +50,8 @@
     <orderFragments>
       <group>CommandGroup.РегистрыСведений</group>
       <commands>InformationRegister.ГрафикиРаботы.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.СведенияОСотрудниках.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.ЗначенияПроцентаПремии.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.Документы</group>

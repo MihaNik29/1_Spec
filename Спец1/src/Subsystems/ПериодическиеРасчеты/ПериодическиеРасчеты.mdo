@@ -16,4 +16,6 @@
   <content>ChartOfCalculationTypes.ДополнительныеНачисления</content>
   <content>CalculationRegister.ОсновныеНачисления</content>
   <content>DataProcessor.ЗаполнениеГрафика</content>
+  <content>InformationRegister.СведенияОСотрудниках</content>
+  <content>InformationRegister.ЗначенияПроцентаПремии</content>
 </mdclass:Subsystem>
