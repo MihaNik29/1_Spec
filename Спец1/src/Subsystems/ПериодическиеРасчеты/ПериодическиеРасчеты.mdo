@@ -15,4 +15,5 @@
   <content>Catalog.Графики</content>
   <content>ChartOfCalculationTypes.ДополнительныеНачисления</content>
   <content>CalculationRegister.ОсновныеНачисления</content>
+  <content>DataProcessor.ЗаполнениеГрафика</content>
 </mdclass:Subsystem>
