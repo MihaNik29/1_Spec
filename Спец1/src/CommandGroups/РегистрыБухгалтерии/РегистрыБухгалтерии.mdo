@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommandGroup xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="de52912e-b849-44e3-bcf9-df7b25905360">
+  <name>РегистрыБухгалтерии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистры бухгалтерии</value>
+  </synonym>
+  <representation>Auto</representation>
+</mdclass:CommandGroup>

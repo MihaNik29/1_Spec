@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00dba90c-5f8a-4463-85c2-45bebcc3e8fe">
+  <producedTypes>
+    <selectionType typeId="4c235176-960d-4fe8-a710-e98454c0e5f3" valueTypeId="10d9b28a-c4cd-4495-8af6-e764bf494c54"/>
+    <listType typeId="e2cd489c-3ea1-42d5-9bf5-4115ae2b4ac0" valueTypeId="9d688216-e63f-4f07-84eb-0470aba529dd"/>
+    <managerType typeId="bc0d5480-a24e-4e79-a925-9a9fe4d128ac" valueTypeId="c412a00d-310e-425a-a555-c0e1c823fc39"/>
+    <recordSetType typeId="5a596a62-cbbb-4e08-b3a6-06e5e2b4731c" valueTypeId="5df33939-5e90-4bf2-a822-e209d9e5b173"/>
+    <recordKeyType typeId="b29891b7-608b-45ba-8fcc-38cdef81ffe0" valueTypeId="2e0da172-5a36-476f-94d8-3356b6a7da0c"/>
+    <recordType typeId="49e61faf-f45a-4e61-9ff5-013b33ee1e87" valueTypeId="3bc969d6-c5df-4048-a392-332cc38f17a9"/>
+    <recordManagerType typeId="26028eeb-8c55-42db-9c77-c2fef59ec15a" valueTypeId="52c664ed-61cb-4d9b-83ac-90256c6648da"/>
+  </producedTypes>
+  <name>УчетнаяПолитика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </recordPresentation>
+  <resources uuid="331f5d9d-2f3b-4a5f-bb2f-a01747b2ddcf">
+    <name>МетодСписания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метод списания</value>
+    </synonym>
+    <type>
+      <types>EnumRef.УчетнаяПолитика</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>
