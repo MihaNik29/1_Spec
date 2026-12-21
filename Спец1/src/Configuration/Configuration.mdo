@@ -19,6 +19,8 @@
   <scriptVariant>Russian</scriptVariant>
   <vendor>УЦ №1</vendor>
   <version>1.0.0.3</version>
+  <useManagedFormInOrdinaryApplication>true</useManagedFormInOrdinaryApplication>
+  <useOrdinaryFormInManagedApplication>true</useOrdinaryFormInManagedApplication>
   <usedMobileApplicationFunctionalities>
     <functionality>
       <use>true</use>
@@ -58,6 +60,7 @@
   <commonPictures>CommonPicture.Расчеты</commonPictures>
   <commonPictures>CommonPicture.БизнесПроцессы</commonPictures>
   <commonPictures>CommonPicture.Сервис</commonPictures>
+  <commonModules>CommonModule.РасчетЗарплаты</commonModules>
   <commandGroups>CommandGroup.Справочники</commandGroups>
   <commandGroups>CommandGroup.Документы</commandGroups>
   <commandGroups>CommandGroup.РегистрыСведений</commandGroups>

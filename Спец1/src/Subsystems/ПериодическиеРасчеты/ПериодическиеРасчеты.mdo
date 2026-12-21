@@ -18,4 +18,5 @@
   <content>DataProcessor.ЗаполнениеГрафика</content>
   <content>InformationRegister.СведенияОСотрудниках</content>
   <content>InformationRegister.ЗначенияПроцентаПремии</content>
+  <content>CommonModule.РасчетЗарплаты</content>
 </mdclass:Subsystem>
