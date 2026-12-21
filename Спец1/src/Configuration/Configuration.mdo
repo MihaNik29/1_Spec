@@ -85,6 +85,7 @@
   <enums>Enum.ВидыНоменклатуры</enums>
   <reports>Report.ОстаткиТоваров</reports>
   <reports>Report.ОстаткиТоваровБУ</reports>
+  <reports>Report.АнализПремий</reports>
   <dataProcessors>DataProcessor.КонсольЗапросов</dataProcessors>
   <dataProcessors>DataProcessor.ЗаполнениеГрафика</dataProcessors>
   <informationRegisters>InformationRegister.РегистрАдресации</informationRegisters>

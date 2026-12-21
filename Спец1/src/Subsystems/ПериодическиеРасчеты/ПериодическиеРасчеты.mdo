@@ -19,4 +19,5 @@
   <content>InformationRegister.СведенияОСотрудниках</content>
   <content>InformationRegister.ЗначенияПроцентаПремии</content>
   <content>CommonModule.РасчетЗарплаты</content>
+  <content>Report.АнализПремий</content>
 </mdclass:Subsystem>
