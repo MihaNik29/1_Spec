@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1875ec41-95eb-45b8-b95b-505db5203ea0">
+  <producedTypes>
+    <selectionType typeId="b78b7bd5-6503-42c2-bff6-ebf5cb45efe4" valueTypeId="6e534dfe-b6d5-4aaa-8a46-25b2b97dd6c9"/>
+    <listType typeId="a8191f06-db40-47e4-9143-58531199a110" valueTypeId="ee78f4b2-2cfb-4ac3-b349-35ef0bb150a5"/>
+    <managerType typeId="a7595b5d-38e2-4d4d-aa80-fee162aee947" valueTypeId="28e6fda2-124b-4ad9-af8f-636b686c5a2a"/>
+    <recordSetType typeId="20f22a26-c46f-4fb0-906f-7a94fac3f307" valueTypeId="e4e67af0-ca50-4fad-be9a-1caaef312c3c"/>
+    <recordKeyType typeId="930db40c-5757-45ea-a0f7-47a277fd30f3" valueTypeId="5c9e4a27-5ddf-4cea-8a0e-6c62564623aa"/>
+    <recordType typeId="5ed50c88-c02b-40ba-baea-95e05354d02e" valueTypeId="1b2ca5fe-031d-4b58-87d9-1bf4d6ce50d2"/>
+    <recordManagerType typeId="19bbda04-8e0f-4fa8-a3f7-4ca7f8ecfe89" valueTypeId="2acc862e-1133-469c-b2ab-c6091425eeb0"/>
+  </producedTypes>
+  <name>ЗначенияПроцентаПремии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Значения процента премии</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Значения процента премии</value>
+  </recordPresentation>
+  <resources uuid="154775e1-337b-46de-a5a5-3bdbf6d2ae26">
+    <name>Процент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="fac5451e-f5ee-4d46-8336-08082466a5df">
+    <name>Стаж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стаж до (лет)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

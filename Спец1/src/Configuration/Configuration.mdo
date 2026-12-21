@@ -19,6 +19,8 @@
   <scriptVariant>Russian</scriptVariant>
   <vendor>УЦ №1</vendor>
   <version>1.0.0.3</version>
+  <useManagedFormInOrdinaryApplication>true</useManagedFormInOrdinaryApplication>
+  <useOrdinaryFormInManagedApplication>true</useOrdinaryFormInManagedApplication>
   <usedMobileApplicationFunctionalities>
     <functionality>
       <use>true</use>
@@ -52,11 +54,13 @@
   </languages>
   <subsystems>Subsystem.ОперативныйУчет</subsystems>
   <subsystems>Subsystem.БухгалтерскийУчет</subsystems>
+  <subsystems>Subsystem.ПериодическиеРасчеты</subsystems>
   <commonPictures>CommonPicture.ОперативныйУчет</commonPictures>
   <commonPictures>CommonPicture.БухгалтерскийУчет</commonPictures>
   <commonPictures>CommonPicture.Расчеты</commonPictures>
   <commonPictures>CommonPicture.БизнесПроцессы</commonPictures>
   <commonPictures>CommonPicture.Сервис</commonPictures>
+  <commonModules>CommonModule.РасчетЗарплаты</commonModules>
   <commandGroups>CommandGroup.Справочники</commandGroups>
   <commandGroups>CommandGroup.Документы</commandGroups>
   <commandGroups>CommandGroup.РегистрыСведений</commandGroups>
@@ -64,12 +68,15 @@
   <commandGroups>CommandGroup.ПВХ</commandGroups>
   <commandGroups>CommandGroup.ПланыСчетов</commandGroups>
   <commandGroups>CommandGroup.РегистрыБухгалтерии</commandGroups>
+  <commandGroups>CommandGroup.РегистрыРасчета</commandGroups>
+  <commandGroups>CommandGroup.ПВР</commandGroups>
   <catalogs>Catalog.Валюты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
   <catalogs>Catalog.Подразделения</catalogs>
   <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.Графики</catalogs>
   <documents>Document.ПриходнаяНакладная</documents>
   <documents>Document.РасходнаяНакладная</documents>
   <documents>Document.НачислениеЗарплаты</documents>
@@ -78,6 +85,7 @@
   <enums>Enum.ВидыНоменклатуры</enums>
   <reports>Report.ОстаткиТоваров</reports>
   <reports>Report.ОстаткиТоваровБУ</reports>
+  <reports>Report.АнализПремий</reports>
   <dataProcessors>DataProcessor.КонсольЗапросов</dataProcessors>
   <dataProcessors>DataProcessor.ЗаполнениеГрафика</dataProcessors>
   <informationRegisters>InformationRegister.РегистрАдресации</informationRegisters>
@@ -85,6 +93,7 @@
   <informationRegisters>InformationRegister.ГрафикиРаботы</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОСотрудниках</informationRegisters>
   <informationRegisters>InformationRegister.УчетнаяПолитика</informationRegisters>
+  <informationRegisters>InformationRegister.ЗначенияПроцентаПремии</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиПоСкладам</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Себестоимость</accumulationRegisters>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.СвойстваОбъектов</chartsOfCharacteristicTypes>
@@ -94,4 +103,6 @@
   <chartsOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartsOfCalculationTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.ДополнительныеНачисления</chartsOfCalculationTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Удержания</chartsOfCalculationTypes>
+  <calculationRegisters>CalculationRegister.ОсновныеНачисления</calculationRegisters>
+  <calculationRegisters>CalculationRegister.ДополнительныеНачисления</calculationRegisters>
 </mdclass:Configuration>
